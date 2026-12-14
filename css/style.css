@@ -67,11 +67,10 @@ h3 { font-weight: 600; font-size: 20px; letter-spacing: 0; }
 .btn-light { background: var(--white); border-color: var(--white); }
 .btn-sm { min-height: 40px; padding: 0 20px; font-size: 13px; }
 
-/* ---------- wordmark (recriado em tipografia — a logo original tem só 150 px) ---------- */
-.wordmark { display: inline-flex; align-items: baseline; flex-wrap: wrap; line-height: 1; color: var(--white); position: relative; padding-bottom: 12px; }
-.wm-celso { font-family: "Jost", sans-serif; font-weight: 200; font-size: 26px; letter-spacing: .02em; }
-.wm-kamura { font-family: "Jost", sans-serif; font-weight: 700; font-size: 26px; letter-spacing: .01em; margin-left: 4px; }
-.wm-local { position: absolute; right: 0; bottom: 0; font-family: "Jost", sans-serif; font-size: 8px; letter-spacing: .42em; color: var(--silver); }
+/* ---------- logo (SVG oficial; branco porque o fundo é sempre escuro) ---------- */
+.wordmark { display: block; flex: none; line-height: 0; }
+.wordmark img { width: 212px; height: auto; }
+.footer .wordmark img { width: 250px; }
 
 /* ---------- header ---------- */
 .header { position: fixed; inset: 0 0 auto 0; z-index: 50; padding: 16px 0; transition: background .3s, padding .3s; }
